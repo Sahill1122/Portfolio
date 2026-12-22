@@ -1155,7 +1155,7 @@ lightningAnimation =
 let tablinks = document.getElementsByClassName("tablinks");
 let tabcontents = document.getElementsByClassName("tabcontents");
 
-function opentab(tabname) {
+function opentab(e, tabname) {
 
     for (let tablink of tablinks) {
         tablink.classList.remove("active-link");
