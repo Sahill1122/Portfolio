@@ -441,7 +441,7 @@ nav ul li a:hover::after{
 /* More compact cards */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(5, 305px);
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 20px;
 }
 
