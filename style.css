@@ -906,3 +906,7 @@ nav .fas{
         background: linear-gradient(rgba(0,0,0,0.75), rgba(255,0,79,0.85));
     }
 }
+
+a, button, input, textarea {
+    cursor: pointer !important;
+}
