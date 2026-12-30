@@ -25,6 +25,10 @@ html {
 .container{
     padding: 10px 10%;
 }
+.logo {
+    font-size: 36px;
+    font-weight: 700;
+}
 
 
 
