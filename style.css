@@ -912,3 +912,9 @@ nav .fas{
 a, button, input, textarea {
     cursor: pointer !important;
 }
+
+
+
+form input:focus, form textarea:focus {
+    outline: 2px solid #ff004f;
+}
